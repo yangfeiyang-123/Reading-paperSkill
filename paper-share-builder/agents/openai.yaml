@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Share Builder"
+  short_description: "Build paper-share PPTs and tracker drafts."
+  default_prompt: "Use $paper-share-builder to create a 3-slide PPT and add-paper form draft from this robotics paper."
